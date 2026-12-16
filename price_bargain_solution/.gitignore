@@ -1,0 +1,10 @@
+# Private input data and generated files
+data/
+*.csv
+*.pkl
+*.log
+__pycache__/
+.venv/
+*.zip
+*_scores.npz
+!model_scores.npz
